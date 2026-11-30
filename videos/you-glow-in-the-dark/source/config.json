@@ -1,0 +1,231 @@
+{
+ "out": "you_glow_in_the_dark_short.mp4",
+ "music_start": 60,
+ "highlight": [
+  "glow in the dark.",
+  "can't see it.",
+  "2009,",
+  "pitch-black room,",
+  "single particles of light.",
+  "bodies glowed.",
+  "visible light,",
+  "1,000 times too faint",
+  "your face,",
+  "your cheeks.",
+  "Dimmest",
+  "4 in the afternoon.",
+  "not body heat.",
+  "tiny chemical reactions,",
+  "burn energy.",
+  "you're glowing...",
+  "they're right."
+ ],
+ "cues": {
+  "dark1": [
+   "l1",
+   "dark."
+  ],
+  "see1": [
+   "l1",
+   "see"
+  ],
+  "y2009": [
+   "l2",
+   "2009,"
+  ],
+  "japan": [
+   "l2",
+   "Japan"
+  ],
+  "pitch": [
+   "l2",
+   "pitch-black"
+  ],
+  "camera": [
+   "l2",
+   "camera"
+  ],
+  "single": [
+   "l2",
+   "single"
+  ],
+  "glowed": [
+   "l3",
+   "glowed."
+  ],
+  "visible": [
+   "l3",
+   "visible"
+  ],
+  "skin": [
+   "l3",
+   "skin."
+  ],
+  "n1000": [
+   "l4",
+   "1,000"
+  ],
+  "faint": [
+   "l4",
+   "faint"
+  ],
+  "eyes": [
+   "l4",
+   "eyes"
+  ],
+  "face": [
+   "l5",
+   "face,"
+  ],
+  "cheeks": [
+   "l5",
+   "cheeks."
+  ],
+  "day6": [
+   "l6",
+   "day."
+  ],
+  "dimmest": [
+   "l6",
+   "Dimmest"
+  ],
+  "brightest6": [
+   "l6",
+   "brightest"
+  ],
+  "four": [
+   "l6",
+   "4"
+  ],
+  "heat": [
+   "l7",
+   "heat."
+  ],
+  "scientists7": [
+   "l7",
+   "Scientists"
+  ],
+  "reactions": [
+   "l7",
+   "reactions,"
+  ],
+  "cells": [
+   "l7",
+   "cells"
+  ],
+  "burn": [
+   "l7",
+   "burn"
+  ],
+  "glowing8": [
+   "l8",
+   "glowing..."
+  ],
+  "right": [
+   "l8",
+   "right."
+  ]
+ },
+ "sfx": [
+  [
+   "chime",
+   0.0,
+   0
+  ],
+  [
+   "whoosh",
+   "l2",
+   -0.6
+  ],
+  [
+   "pop",
+   "y2009",
+   -0.1
+  ],
+  [
+   "pop",
+   "camera",
+   -0.3
+  ],
+  [
+   "rise",
+   "glowed",
+   -0.7
+  ],
+  [
+   "chime",
+   "glowed",
+   -0.05
+  ],
+  [
+   "whoosh",
+   "l4",
+   -0.6
+  ],
+  [
+   "rise",
+   "faint",
+   -0.1
+  ],
+  [
+   "chime",
+   "faint",
+   1.2
+  ],
+  [
+   "whoosh",
+   "l5",
+   -0.6
+  ],
+  [
+   "pop",
+   "cheeks",
+   -0.3
+  ],
+  [
+   "whoosh",
+   "l6",
+   -0.6
+  ],
+  [
+   "rise",
+   "dimmest",
+   -0.3
+  ],
+  [
+   "chime",
+   "four",
+   -0.1
+  ],
+  [
+   "whoosh",
+   "l7",
+   -0.6
+  ],
+  [
+   "thud",
+   "heat",
+   -0.2
+  ],
+  [
+   "pop",
+   "reactions",
+   -0.5
+  ],
+  [
+   "whoosh",
+   "l8",
+   -0.6
+  ],
+  [
+   "chime",
+   "l8",
+   -0.1
+  ],
+  [
+   "thud",
+   "right",
+   -0.15
+  ]
+ ]
+}
