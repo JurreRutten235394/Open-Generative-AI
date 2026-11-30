@@ -1,0 +1,340 @@
+{
+ "out": "one_hand_knuckles_short.mp4",
+ "music_start": 80,
+ "highlight": [
+  "only one hand,",
+  "50 years.",
+  "arthritis.",
+  "tested it.",
+  "left hand",
+  "twice,",
+  "right hand alone.",
+  "36,500 cracks",
+  "almost none",
+  "No arthritis",
+  "no difference",
+  "Bigger studies",
+  "link to arthritis",
+  "gas bubble",
+  "fluid inside your joint.",
+  "Ig Nobel Prize",
+  "60 years",
+  "one hand."
+ ],
+ "cues": {
+  "cracked1": [
+   "l1",
+   "cracked"
+  ],
+  "onehand": [
+   "l1",
+   "hand,"
+  ],
+  "y50": [
+   "l1",
+   "50"
+  ],
+  "mother": [
+   "l2",
+   "mother"
+  ],
+  "arthritis2": [
+   "l2",
+   "arthritis."
+  ],
+  "tested": [
+   "l2",
+   "tested"
+  ],
+  "every": [
+   "l3",
+   "Every"
+  ],
+  "left3": [
+   "l3",
+   "left"
+  ],
+  "twice": [
+   "l3",
+   "twice,"
+  ],
+  "right3": [
+   "l3",
+   "right"
+  ],
+  "alone": [
+   "l3",
+   "alone."
+  ],
+  "n36": [
+   "l4",
+   "36,500"
+  ],
+  "cracks4": [
+   "l4",
+   "cracks"
+  ],
+  "none": [
+   "l4",
+   "none"
+  ],
+  "checked": [
+   "l5",
+   "checked"
+  ],
+  "noarth": [
+   "l5",
+   "No"
+  ],
+  "either5": [
+   "l5",
+   "either"
+  ],
+  "diff": [
+   "l5",
+   "difference"
+  ],
+  "bigger": [
+   "l6",
+   "Bigger"
+  ],
+  "link": [
+   "l6",
+   "link"
+  ],
+  "pop": [
+   "l7",
+   "pop"
+  ],
+  "bubble": [
+   "l7",
+   "bubble"
+  ],
+  "fluid": [
+   "l7",
+   "fluid"
+  ],
+  "joint": [
+   "l7",
+   "joint."
+  ],
+  "y2009": [
+   "l8",
+   "2009,"
+  ],
+  "ig": [
+   "l8",
+   "Ig"
+  ],
+  "n60": [
+   "l8",
+   "60"
+  ],
+  "just9": [
+   "l9",
+   "just"
+  ]
+ },
+ "sfx": [
+  [
+   "pop",
+   0.3,
+   0
+  ],
+  [
+   "pop",
+   1.0,
+   0
+  ],
+  [
+   "pop",
+   1.7,
+   0
+  ],
+  [
+   "pop",
+   2.4,
+   0
+  ],
+  [
+   "whoosh",
+   "l2",
+   -0.6
+  ],
+  [
+   "pop",
+   "mother",
+   -0.1
+  ],
+  [
+   "thud",
+   "tested",
+   -0.2
+  ],
+  [
+   "whoosh",
+   "l3",
+   -0.6
+  ],
+  [
+   "pop",
+   "every",
+   0.15
+  ],
+  [
+   "pop",
+   "every",
+   0.43
+  ],
+  [
+   "pop",
+   "every",
+   0.85
+  ],
+  [
+   "pop",
+   "every",
+   1.13
+  ],
+  [
+   "pop",
+   "every",
+   1.55
+  ],
+  [
+   "pop",
+   "every",
+   1.83
+  ],
+  [
+   "pop",
+   "every",
+   2.25
+  ],
+  [
+   "pop",
+   "every",
+   2.53
+  ],
+  [
+   "pop",
+   "every",
+   2.95
+  ],
+  [
+   "pop",
+   "every",
+   3.23
+  ],
+  [
+   "pop",
+   "every",
+   3.65
+  ],
+  [
+   "pop",
+   "every",
+   3.93
+  ],
+  [
+   "pop",
+   "every",
+   4.35
+  ],
+  [
+   "pop",
+   "every",
+   4.63
+  ],
+  [
+   "whoosh",
+   "l4",
+   -0.6
+  ],
+  [
+   "rise",
+   "n36",
+   -0.5
+  ],
+  [
+   "chime",
+   "n36",
+   1.1
+  ],
+  [
+   "whoosh",
+   "l5",
+   -0.6
+  ],
+  [
+   "chime",
+   "noarth",
+   -0.2
+  ],
+  [
+   "chime",
+   "either5",
+   -0.2
+  ],
+  [
+   "thud",
+   "diff",
+   -0.2
+  ],
+  [
+   "whoosh",
+   "l6",
+   -0.6
+  ],
+  [
+   "pop",
+   "link",
+   -0.3
+  ],
+  [
+   "whoosh",
+   "l7",
+   -0.6
+  ],
+  [
+   "pop",
+   "bubble",
+   -0.4
+  ],
+  [
+   "whoosh",
+   "l8",
+   -0.6
+  ],
+  [
+   "rise",
+   "ig",
+   -0.8
+  ],
+  [
+   "chime",
+   "ig",
+   -0.1
+  ],
+  [
+   "pop",
+   "n60",
+   -0.3
+  ],
+  [
+   "whoosh",
+   "l9",
+   -0.6
+  ],
+  [
+   "pop",
+   "l9",
+   0.35
+  ],
+  [
+   "pop",
+   "l9",
+   1.05
+  ]
+ ]
+}
