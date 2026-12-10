@@ -1,0 +1,235 @@
+{
+ "out": "your_voice_on_recordings_short.mp4",
+ "music_start": 100,
+ "highlight": [
+  "how everyone else hears you.",
+  "two ways:",
+  "the air,",
+  "bones of your skull.",
+  "low notes,",
+  "deeper and richer.",
+  "only hears the air.",
+  "thinner and higher.",
+  "Plug your ears",
+  "the bone part.",
+  "the twist.",
+  "2013",
+  "their own",
+  "more attractive",
+  "isn't worse.",
+  "you're used to."
+ ],
+ "cues": {
+  "recordings": [
+   "l1",
+   "recordings?"
+  ],
+  "everyone": [
+   "l1",
+   "everyone"
+  ],
+  "talk": [
+   "l2",
+   "talk,"
+  ],
+  "twoways": [
+   "l2",
+   "two"
+  ],
+  "air2": [
+   "l2",
+   "air,"
+  ],
+  "bones": [
+   "l2",
+   "bones"
+  ],
+  "skull2": [
+   "l2",
+   "skull."
+  ],
+  "boosts": [
+   "l3",
+   "boosts"
+  ],
+  "low": [
+   "l3",
+   "low"
+  ],
+  "deeper": [
+   "l3",
+   "deeper"
+  ],
+  "mic": [
+   "l4",
+   "microphone"
+  ],
+  "air4": [
+   "l4",
+   "air."
+  ],
+  "thinner": [
+   "l4",
+   "thinner"
+  ],
+  "plug": [
+   "l5",
+   "Plug"
+  ],
+  "boomy": [
+   "l5",
+   "boomy"
+  ],
+  "bone5": [
+   "l5",
+   "bone"
+  ],
+  "twist": [
+   "l6",
+   "twist."
+  ],
+  "y2013": [
+   "l6",
+   "2013"
+  ],
+  "rated6": [
+   "l6",
+   "rated"
+  ],
+  "without": [
+   "l6",
+   "without"
+  ],
+  "own6": [
+   "l6",
+   "own"
+  ],
+  "own7": [
+   "l7",
+   "own"
+  ],
+  "attractive": [
+   "l7",
+   "attractive"
+  ],
+  "others": [
+   "l7",
+   "other"
+  ],
+  "worse": [
+   "l8",
+   "worse."
+  ],
+  "used": [
+   "l8",
+   "used"
+  ]
+ },
+ "sfx": [
+  [
+   "pop",
+   0.0,
+   0
+  ],
+  [
+   "whoosh",
+   "l2",
+   -0.6
+  ],
+  [
+   "pop",
+   "air2",
+   -0.3
+  ],
+  [
+   "rise",
+   "bones",
+   -0.4
+  ],
+  [
+   "whoosh",
+   "l3",
+   -0.6
+  ],
+  [
+   "rise",
+   "boosts",
+   -0.2
+  ],
+  [
+   "chime",
+   "deeper",
+   -0.3
+  ],
+  [
+   "whoosh",
+   "l4",
+   -0.6
+  ],
+  [
+   "thud",
+   "mic",
+   -0.2
+  ],
+  [
+   "pop",
+   "thinner",
+   -0.3
+  ],
+  [
+   "whoosh",
+   "l5",
+   -0.6
+  ],
+  [
+   "thud",
+   "l5",
+   -0.1
+  ],
+  [
+   "rise",
+   "boomy",
+   -0.4
+  ],
+  [
+   "whoosh",
+   "l6",
+   -0.6
+  ],
+  [
+   "pop",
+   "y2013",
+   -0.3
+  ],
+  [
+   "chime",
+   "own6",
+   -0.2
+  ],
+  [
+   "whoosh",
+   "l7",
+   -0.6
+  ],
+  [
+   "rise",
+   "own7",
+   -0.2
+  ],
+  [
+   "chime",
+   "attractive",
+   0.0
+  ],
+  [
+   "whoosh",
+   "l8",
+   -0.6
+  ],
+  [
+   "pop",
+   "used",
+   0
+  ]
+ ]
+}
